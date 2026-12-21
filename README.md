@@ -18,7 +18,7 @@ The Prompt-Based Quiz Generator is an AI-powered application developed using **A
 - Generates the final output as a text file.
 
 ## Technologies Used
-- Altair AI Studio
+- Altair AI Studio/ RapidMiner
 - Generative AI
 - Prompt Engineering
 
