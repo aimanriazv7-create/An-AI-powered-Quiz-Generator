@@ -2,17 +2,16 @@
 # Prompt-Based Multi-Format Quiz Generator
 
 ## Project Overview
-The Prompt-Based Quiz Generator is an AI-powered application developed using **Altair AI Studio**. It uses prompt engineering and generative AI to create customized multiple-choice quizzes based on the information and preferences provided by the user.
+The Prompt-Based Quiz Generator is an AI-powered application developed using **Altair AI Studio/RapidMiner**. It uses prompt engineering and generative AI to create customized multiple-choice quizzes based on the information and preferences provided by the user.
 
 ## Features
-- Generates multiple-choice questions (MCQs).
+- Generates quiz of four types i-e, MCQs, Fill in the blanks, True False and Columns.
 - Accepts a topic or reference text.
 - Allows users to select the difficulty level.
 - Allows users to specify the number of questions.
 - Supports different languages.
 - Incorporates Bloom's Taxonomy levels.
 - Allows users to provide a question source or reference.
-- Provides four options for each question.
 - Includes an answer key at the end.
 - Provides 2–3 lines of explanation for complex answers.
 - Generates the final output as a text file.
@@ -37,7 +36,7 @@ The Prompt-Based Quiz Generator is an AI-powered application developed using **A
 - Saves the output as a text file.
 
 ## How to Use
-1. Open the Application Workflow in Altair AI Studio.
+1. Import the the Application Workflow in Altair AI Studio.
 2. Enter the required information.
 3. Select the difficulty and Bloom's Taxonomy levels.
 4. Specify the number of questions and preferred language.
@@ -49,7 +48,7 @@ The Prompt-Based Quiz Generator is an AI-powered application developed using **A
 YouTube Video: https://youtu.be/Aq8hTkiBwoc?si=mMXjnN1DbPrY_6Fz
 
 ## Output
-A text file containing multiple-choice questions, four options for each question, an answer key, and explanations for complex answers.
+A text file containing required type of quiz , an answer key, and explanations for complex answers.
 
 ## Author
 Developed using Altair AI Studio as a prompt engineering project.
